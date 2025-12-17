@@ -1,0 +1,2 @@
+How do I get my Canon printer to ignore empty ink cartridges?
+When the cartridge shows it's empty (although we know this isn't accurate), hold the printer's stop/reset button for 5 seconds. This action overrides the warning from the cartridge chip, allowing you to continue printing as usual. By doing this, you'll disable the status monitor in your Canon printer.30 May 2023
